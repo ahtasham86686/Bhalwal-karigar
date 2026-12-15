@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "293053399179",
+    "project_id": "bhalwal-karigar",
+    "storage_bucket": "bhalwal-karigar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293053399179:android:faa4357d672528813a148e",
+        "android_client_info": {
+          "package_name": "com.ahtasham86686.bhalwal.karigar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD20F-EmfhLmd2Whlbwj8vZviaQBBxFPxI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
